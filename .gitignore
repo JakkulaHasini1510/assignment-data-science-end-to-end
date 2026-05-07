@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+data/raw/*.xlsx
+data/raw/*.xls
+data/processed/*.csv
+models/*.joblib
+models/*.keras
+!models/registry.json
+!reports/model_comparison.csv

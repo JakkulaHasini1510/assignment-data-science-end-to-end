@@ -1,0 +1,1684 @@
+{
+  "data_path": "data\\raw\\sales_data.xlsx",
+  "horizon": 8,
+  "frequency": "W-MON",
+  "states": {
+    "Alabama": {
+      "best_model": "xgboost",
+      "artifact_path": "C:\\Users\\jakku\\Documents\\Codex\\2026-05-06\\assignment-data-science-end-to-end\\models\\alabama__xgboost.joblib",
+      "last_train_date": "2023-12-04",
+      "forecast": [
+        {
+          "date": "2023-12-11",
+          "sales_forecast": 401268512.0
+        },
+        {
+          "date": "2023-12-18",
+          "sales_forecast": 399054336.0
+        },
+        {
+          "date": "2023-12-25",
+          "sales_forecast": 403003776.0
+        },
+        {
+          "date": "2024-01-01",
+          "sales_forecast": 340614912.0
+        },
+        {
+          "date": "2024-01-08",
+          "sales_forecast": 325168256.0
+        },
+        {
+          "date": "2024-01-15",
+          "sales_forecast": 335485952.0
+        },
+        {
+          "date": "2024-01-22",
+          "sales_forecast": 326613440.0
+        },
+        {
+          "date": "2024-01-29",
+          "sales_forecast": 300963456.0
+        }
+      ]
+    },
+    "Arizona": {
+      "best_model": "sarima",
+      "artifact_path": "C:\\Users\\jakku\\Documents\\Codex\\2026-05-06\\assignment-data-science-end-to-end\\models\\arizona__sarima.joblib",
+      "last_train_date": "2023-12-04",
+      "forecast": [
+        {
+          "date": "2023-12-11",
+          "sales_forecast": 498689747.8804602
+        },
+        {
+          "date": "2023-12-18",
+          "sales_forecast": 374854008.8656729
+        },
+        {
+          "date": "2023-12-25",
+          "sales_forecast": 371138548.704726
+        },
+        {
+          "date": "2024-01-01",
+          "sales_forecast": 376690388.16523206
+        },
+        {
+          "date": "2024-01-08",
+          "sales_forecast": 387085706.3727597
+        },
+        {
+          "date": "2024-01-15",
+          "sales_forecast": 372353022.30345935
+        },
+        {
+          "date": "2024-01-22",
+          "sales_forecast": 365921001.3128663
+        },
+        {
+          "date": "2024-01-29",
+          "sales_forecast": 366644358.8142919
+        }
+      ]
+    },
+    "Arkansas": {
+      "best_model": "xgboost",
+      "artifact_path": "C:\\Users\\jakku\\Documents\\Codex\\2026-05-06\\assignment-data-science-end-to-end\\models\\arkansas__xgboost.joblib",
+      "last_train_date": "2023-12-04",
+      "forecast": [
+        {
+          "date": "2023-12-11",
+          "sales_forecast": 228258416.0
+        },
+        {
+          "date": "2023-12-18",
+          "sales_forecast": 205794096.0
+        },
+        {
+          "date": "2023-12-25",
+          "sales_forecast": 211580080.0
+        },
+        {
+          "date": "2024-01-01",
+          "sales_forecast": 173517328.0
+        },
+        {
+          "date": "2024-01-08",
+          "sales_forecast": 181687536.0
+        },
+        {
+          "date": "2024-01-15",
+          "sales_forecast": 179708352.0
+        },
+        {
+          "date": "2024-01-22",
+          "sales_forecast": 171651408.0
+        },
+        {
+          "date": "2024-01-29",
+          "sales_forecast": 157306816.0
+        }
+      ]
+    },
+    "California": {
+      "best_model": "xgboost",
+      "artifact_path": "C:\\Users\\jakku\\Documents\\Codex\\2026-05-06\\assignment-data-science-end-to-end\\models\\california__xgboost.joblib",
+      "last_train_date": "2023-12-04",
+      "forecast": [
+        {
+          "date": "2023-12-11",
+          "sales_forecast": 1720937088.0
+        },
+        {
+          "date": "2023-12-18",
+          "sales_forecast": 1727484800.0
+        },
+        {
+          "date": "2023-12-25",
+          "sales_forecast": 1697746944.0
+        },
+        {
+          "date": "2024-01-01",
+          "sales_forecast": 1550200448.0
+        },
+        {
+          "date": "2024-01-08",
+          "sales_forecast": 1523090176.0
+        },
+        {
+          "date": "2024-01-15",
+          "sales_forecast": 1432718592.0
+        },
+        {
+          "date": "2024-01-22",
+          "sales_forecast": 1273424768.0
+        },
+        {
+          "date": "2024-01-29",
+          "sales_forecast": 1216758400.0
+        }
+      ]
+    },
+    "Colorado": {
+      "best_model": "xgboost",
+      "artifact_path": "C:\\Users\\jakku\\Documents\\Codex\\2026-05-06\\assignment-data-science-end-to-end\\models\\colorado__xgboost.joblib",
+      "last_train_date": "2023-12-04",
+      "forecast": [
+        {
+          "date": "2023-12-11",
+          "sales_forecast": 351366976.0
+        },
+        {
+          "date": "2023-12-18",
+          "sales_forecast": 355444416.0
+        },
+        {
+          "date": "2023-12-25",
+          "sales_forecast": 346345824.0
+        },
+        {
+          "date": "2024-01-01",
+          "sales_forecast": 308755360.0
+        },
+        {
+          "date": "2024-01-08",
+          "sales_forecast": 307361632.0
+        },
+        {
+          "date": "2024-01-15",
+          "sales_forecast": 307361632.0
+        },
+        {
+          "date": "2024-01-22",
+          "sales_forecast": 288519872.0
+        },
+        {
+          "date": "2024-01-29",
+          "sales_forecast": 259741264.0
+        }
+      ]
+    },
+    "Connecticut": {
+      "best_model": "sarima",
+      "artifact_path": "C:\\Users\\jakku\\Documents\\Codex\\2026-05-06\\assignment-data-science-end-to-end\\models\\connecticut__sarima.joblib",
+      "last_train_date": "2023-12-04",
+      "forecast": [
+        {
+          "date": "2023-12-11",
+          "sales_forecast": 197384770.9128924
+        },
+        {
+          "date": "2023-12-18",
+          "sales_forecast": 152232155.5965392
+        },
+        {
+          "date": "2023-12-25",
+          "sales_forecast": 153407625.87622547
+        },
+        {
+          "date": "2024-01-01",
+          "sales_forecast": 150640654.78486472
+        },
+        {
+          "date": "2024-01-08",
+          "sales_forecast": 150586554.66550487
+        },
+        {
+          "date": "2024-01-15",
+          "sales_forecast": 146978910.9456342
+        },
+        {
+          "date": "2024-01-22",
+          "sales_forecast": 143372672.54905665
+        },
+        {
+          "date": "2024-01-29",
+          "sales_forecast": 146405452.52266428
+        }
+      ]
+    },
+    "Florida": {
+      "best_model": "sarima",
+      "artifact_path": "C:\\Users\\jakku\\Documents\\Codex\\2026-05-06\\assignment-data-science-end-to-end\\models\\florida__sarima.joblib",
+      "last_train_date": "2023-12-04",
+      "forecast": [
+        {
+          "date": "2023-12-11",
+          "sales_forecast": 1665929391.891721
+        },
+        {
+          "date": "2023-12-18",
+          "sales_forecast": 1355434724.8107507
+        },
+        {
+          "date": "2023-12-25",
+          "sales_forecast": 1336997989.889844
+        },
+        {
+          "date": "2024-01-01",
+          "sales_forecast": 1356115954.769857
+        },
+        {
+          "date": "2024-01-08",
+          "sales_forecast": 1380185543.9075775
+        },
+        {
+          "date": "2024-01-15",
+          "sales_forecast": 1327455967.4212937
+        },
+        {
+          "date": "2024-01-22",
+          "sales_forecast": 1315909395.5777872
+        },
+        {
+          "date": "2024-01-29",
+          "sales_forecast": 1321905228.0577564
+        }
+      ]
+    },
+    "Georgia": {
+      "best_model": "sarima",
+      "artifact_path": "C:\\Users\\jakku\\Documents\\Codex\\2026-05-06\\assignment-data-science-end-to-end\\models\\georgia__sarima.joblib",
+      "last_train_date": "2023-12-04",
+      "forecast": [
+        {
+          "date": "2023-12-11",
+          "sales_forecast": 836092582.2377228
+        },
+        {
+          "date": "2023-12-18",
+          "sales_forecast": 649725644.711247
+        },
+        {
+          "date": "2023-12-25",
+          "sales_forecast": 639389208.9371771
+        },
+        {
+          "date": "2024-01-01",
+          "sales_forecast": 649579060.4901279
+        },
+        {
+          "date": "2024-01-08",
+          "sales_forecast": 669494866.5603586
+        },
+        {
+          "date": "2024-01-15",
+          "sales_forecast": 641372853.0822972
+        },
+        {
+          "date": "2024-01-22",
+          "sales_forecast": 621971526.3264633
+        },
+        {
+          "date": "2024-01-29",
+          "sales_forecast": 630142696.5283113
+        }
+      ]
+    },
+    "Illinois": {
+      "best_model": "xgboost",
+      "artifact_path": "C:\\Users\\jakku\\Documents\\Codex\\2026-05-06\\assignment-data-science-end-to-end\\models\\illinois__xgboost.joblib",
+      "last_train_date": "2023-12-04",
+      "forecast": [
+        {
+          "date": "2023-12-11",
+          "sales_forecast": 600586240.0
+        },
+        {
+          "date": "2023-12-18",
+          "sales_forecast": 604244608.0
+        },
+        {
+          "date": "2023-12-25",
+          "sales_forecast": 602002048.0
+        },
+        {
+          "date": "2024-01-01",
+          "sales_forecast": 515507040.0
+        },
+        {
+          "date": "2024-01-08",
+          "sales_forecast": 497563840.0
+        },
+        {
+          "date": "2024-01-15",
+          "sales_forecast": 509197248.0
+        },
+        {
+          "date": "2024-01-22",
+          "sales_forecast": 496159392.0
+        },
+        {
+          "date": "2024-01-29",
+          "sales_forecast": 471719712.0
+        }
+      ]
+    },
+    "Indiana": {
+      "best_model": "xgboost",
+      "artifact_path": "C:\\Users\\jakku\\Documents\\Codex\\2026-05-06\\assignment-data-science-end-to-end\\models\\indiana__xgboost.joblib",
+      "last_train_date": "2023-12-04",
+      "forecast": [
+        {
+          "date": "2023-12-11",
+          "sales_forecast": 398870208.0
+        },
+        {
+          "date": "2023-12-18",
+          "sales_forecast": 387877376.0
+        },
+        {
+          "date": "2023-12-25",
+          "sales_forecast": 387877376.0
+        },
+        {
+          "date": "2024-01-01",
+          "sales_forecast": 308602272.0
+        },
+        {
+          "date": "2024-01-08",
+          "sales_forecast": 307962432.0
+        },
+        {
+          "date": "2024-01-15",
+          "sales_forecast": 308891424.0
+        },
+        {
+          "date": "2024-01-22",
+          "sales_forecast": 308891424.0
+        },
+        {
+          "date": "2024-01-29",
+          "sales_forecast": 298339040.0
+        }
+      ]
+    },
+    "Iowa": {
+      "best_model": "sarima",
+      "artifact_path": "C:\\Users\\jakku\\Documents\\Codex\\2026-05-06\\assignment-data-science-end-to-end\\models\\iowa__sarima.joblib",
+      "last_train_date": "2023-12-04",
+      "forecast": [
+        {
+          "date": "2023-12-11",
+          "sales_forecast": 255244078.09662366
+        },
+        {
+          "date": "2023-12-18",
+          "sales_forecast": 197108636.6970486
+        },
+        {
+          "date": "2023-12-25",
+          "sales_forecast": 191897191.01540393
+        },
+        {
+          "date": "2024-01-01",
+          "sales_forecast": 196102054.52083752
+        },
+        {
+          "date": "2024-01-08",
+          "sales_forecast": 201762223.64338583
+        },
+        {
+          "date": "2024-01-15",
+          "sales_forecast": 190202915.2828654
+        },
+        {
+          "date": "2024-01-22",
+          "sales_forecast": 187982173.3688428
+        },
+        {
+          "date": "2024-01-29",
+          "sales_forecast": 188770066.82007417
+        }
+      ]
+    },
+    "Kansas": {
+      "best_model": "sarima",
+      "artifact_path": "C:\\Users\\jakku\\Documents\\Codex\\2026-05-06\\assignment-data-science-end-to-end\\models\\kansas__sarima.joblib",
+      "last_train_date": "2023-12-04",
+      "forecast": [
+        {
+          "date": "2023-12-11",
+          "sales_forecast": 199180893.68501025
+        },
+        {
+          "date": "2023-12-18",
+          "sales_forecast": 154146928.30125004
+        },
+        {
+          "date": "2023-12-25",
+          "sales_forecast": 154029109.1121996
+        },
+        {
+          "date": "2024-01-01",
+          "sales_forecast": 153524458.06582066
+        },
+        {
+          "date": "2024-01-08",
+          "sales_forecast": 154851323.55251488
+        },
+        {
+          "date": "2024-01-15",
+          "sales_forecast": 148280599.92296576
+        },
+        {
+          "date": "2024-01-22",
+          "sales_forecast": 145483045.3440905
+        },
+        {
+          "date": "2024-01-29",
+          "sales_forecast": 147914039.72133726
+        }
+      ]
+    },
+    "Kentucky": {
+      "best_model": "sarima",
+      "artifact_path": "C:\\Users\\jakku\\Documents\\Codex\\2026-05-06\\assignment-data-science-end-to-end\\models\\kentucky__sarima.joblib",
+      "last_train_date": "2023-12-04",
+      "forecast": [
+        {
+          "date": "2023-12-11",
+          "sales_forecast": 382400779.7707526
+        },
+        {
+          "date": "2023-12-18",
+          "sales_forecast": 293073735.2402507
+        },
+        {
+          "date": "2023-12-25",
+          "sales_forecast": 289302499.2458887
+        },
+        {
+          "date": "2024-01-01",
+          "sales_forecast": 292302377.8543348
+        },
+        {
+          "date": "2024-01-08",
+          "sales_forecast": 299517237.67921215
+        },
+        {
+          "date": "2024-01-15",
+          "sales_forecast": 287864565.56843364
+        },
+        {
+          "date": "2024-01-22",
+          "sales_forecast": 276820072.62017024
+        },
+        {
+          "date": "2024-01-29",
+          "sales_forecast": 279309982.55271125
+        }
+      ]
+    },
+    "Louisiana": {
+      "best_model": "xgboost",
+      "artifact_path": "C:\\Users\\jakku\\Documents\\Codex\\2026-05-06\\assignment-data-science-end-to-end\\models\\louisiana__xgboost.joblib",
+      "last_train_date": "2023-12-04",
+      "forecast": [
+        {
+          "date": "2023-12-11",
+          "sales_forecast": 352466272.0
+        },
+        {
+          "date": "2023-12-18",
+          "sales_forecast": 373629792.0
+        },
+        {
+          "date": "2023-12-25",
+          "sales_forecast": 337873664.0
+        },
+        {
+          "date": "2024-01-01",
+          "sales_forecast": 311235648.0
+        },
+        {
+          "date": "2024-01-08",
+          "sales_forecast": 309784064.0
+        },
+        {
+          "date": "2024-01-15",
+          "sales_forecast": 314112384.0
+        },
+        {
+          "date": "2024-01-22",
+          "sales_forecast": 306969056.0
+        },
+        {
+          "date": "2024-01-29",
+          "sales_forecast": 283810304.0
+        }
+      ]
+    },
+    "Maine": {
+      "best_model": "xgboost",
+      "artifact_path": "C:\\Users\\jakku\\Documents\\Codex\\2026-05-06\\assignment-data-science-end-to-end\\models\\maine__xgboost.joblib",
+      "last_train_date": "2023-12-04",
+      "forecast": [
+        {
+          "date": "2023-12-11",
+          "sales_forecast": 85537672.0
+        },
+        {
+          "date": "2023-12-18",
+          "sales_forecast": 83906560.0
+        },
+        {
+          "date": "2023-12-25",
+          "sales_forecast": 83582320.0
+        },
+        {
+          "date": "2024-01-01",
+          "sales_forecast": 68713648.0
+        },
+        {
+          "date": "2024-01-08",
+          "sales_forecast": 66762964.0
+        },
+        {
+          "date": "2024-01-15",
+          "sales_forecast": 65404376.0
+        },
+        {
+          "date": "2024-01-22",
+          "sales_forecast": 62205604.0
+        },
+        {
+          "date": "2024-01-29",
+          "sales_forecast": 57322984.0
+        }
+      ]
+    },
+    "Maryland": {
+      "best_model": "sarima",
+      "artifact_path": "C:\\Users\\jakku\\Documents\\Codex\\2026-05-06\\assignment-data-science-end-to-end\\models\\maryland__sarima.joblib",
+      "last_train_date": "2023-12-04",
+      "forecast": [
+        {
+          "date": "2023-12-11",
+          "sales_forecast": 361399283.5487679
+        },
+        {
+          "date": "2023-12-18",
+          "sales_forecast": 277774605.9756456
+        },
+        {
+          "date": "2023-12-25",
+          "sales_forecast": 280506204.9378908
+        },
+        {
+          "date": "2024-01-01",
+          "sales_forecast": 278038446.25792456
+        },
+        {
+          "date": "2024-01-08",
+          "sales_forecast": 279327764.02962756
+        },
+        {
+          "date": "2024-01-15",
+          "sales_forecast": 271818641.4839134
+        },
+        {
+          "date": "2024-01-22",
+          "sales_forecast": 266659262.43009704
+        },
+        {
+          "date": "2024-01-29",
+          "sales_forecast": 268655329.2134052
+        }
+      ]
+    },
+    "Massachusetts": {
+      "best_model": "xgboost",
+      "artifact_path": "C:\\Users\\jakku\\Documents\\Codex\\2026-05-06\\assignment-data-science-end-to-end\\models\\massachusetts__xgboost.joblib",
+      "last_train_date": "2023-12-04",
+      "forecast": [
+        {
+          "date": "2023-12-11",
+          "sales_forecast": 332870816.0
+        },
+        {
+          "date": "2023-12-18",
+          "sales_forecast": 329596800.0
+        },
+        {
+          "date": "2023-12-25",
+          "sales_forecast": 327881696.0
+        },
+        {
+          "date": "2024-01-01",
+          "sales_forecast": 270739968.0
+        },
+        {
+          "date": "2024-01-08",
+          "sales_forecast": 266687168.0
+        },
+        {
+          "date": "2024-01-15",
+          "sales_forecast": 258442176.0
+        },
+        {
+          "date": "2024-01-22",
+          "sales_forecast": 257412688.0
+        },
+        {
+          "date": "2024-01-29",
+          "sales_forecast": 256040784.0
+        }
+      ]
+    },
+    "Michigan": {
+      "best_model": "xgboost",
+      "artifact_path": "C:\\Users\\jakku\\Documents\\Codex\\2026-05-06\\assignment-data-science-end-to-end\\models\\michigan__xgboost.joblib",
+      "last_train_date": "2023-12-04",
+      "forecast": [
+        {
+          "date": "2023-12-11",
+          "sales_forecast": 535773280.0
+        },
+        {
+          "date": "2023-12-18",
+          "sales_forecast": 534407520.0
+        },
+        {
+          "date": "2023-12-25",
+          "sales_forecast": 534784768.0
+        },
+        {
+          "date": "2024-01-01",
+          "sales_forecast": 464514240.0
+        },
+        {
+          "date": "2024-01-08",
+          "sales_forecast": 450323200.0
+        },
+        {
+          "date": "2024-01-15",
+          "sales_forecast": 449751808.0
+        },
+        {
+          "date": "2024-01-22",
+          "sales_forecast": 428687744.0
+        },
+        {
+          "date": "2024-01-29",
+          "sales_forecast": 418168512.0
+        }
+      ]
+    },
+    "Minnesota": {
+      "best_model": "sarima",
+      "artifact_path": "C:\\Users\\jakku\\Documents\\Codex\\2026-05-06\\assignment-data-science-end-to-end\\models\\minnesota__sarima.joblib",
+      "last_train_date": "2023-12-04",
+      "forecast": [
+        {
+          "date": "2023-12-11",
+          "sales_forecast": 346274156.06693244
+        },
+        {
+          "date": "2023-12-18",
+          "sales_forecast": 268676954.69654185
+        },
+        {
+          "date": "2023-12-25",
+          "sales_forecast": 263236501.19989443
+        },
+        {
+          "date": "2024-01-01",
+          "sales_forecast": 262419919.49871847
+        },
+        {
+          "date": "2024-01-08",
+          "sales_forecast": 265448053.7382149
+        },
+        {
+          "date": "2024-01-15",
+          "sales_forecast": 257241033.54449162
+        },
+        {
+          "date": "2024-01-22",
+          "sales_forecast": 255303998.9451728
+        },
+        {
+          "date": "2024-01-29",
+          "sales_forecast": 255263783.9233831
+        }
+      ]
+    },
+    "Mississippi": {
+      "best_model": "xgboost",
+      "artifact_path": "C:\\Users\\jakku\\Documents\\Codex\\2026-05-06\\assignment-data-science-end-to-end\\models\\mississippi__xgboost.joblib",
+      "last_train_date": "2023-12-04",
+      "forecast": [
+        {
+          "date": "2023-12-11",
+          "sales_forecast": 241813232.0
+        },
+        {
+          "date": "2023-12-18",
+          "sales_forecast": 238003424.0
+        },
+        {
+          "date": "2023-12-25",
+          "sales_forecast": 235639904.0
+        },
+        {
+          "date": "2024-01-01",
+          "sales_forecast": 196685264.0
+        },
+        {
+          "date": "2024-01-08",
+          "sales_forecast": 195104320.0
+        },
+        {
+          "date": "2024-01-15",
+          "sales_forecast": 195104320.0
+        },
+        {
+          "date": "2024-01-22",
+          "sales_forecast": 194055536.0
+        },
+        {
+          "date": "2024-01-29",
+          "sales_forecast": 196936688.0
+        }
+      ]
+    },
+    "Missouri": {
+      "best_model": "xgboost",
+      "artifact_path": "C:\\Users\\jakku\\Documents\\Codex\\2026-05-06\\assignment-data-science-end-to-end\\models\\missouri__xgboost.joblib",
+      "last_train_date": "2023-12-04",
+      "forecast": [
+        {
+          "date": "2023-12-11",
+          "sales_forecast": 366148352.0
+        },
+        {
+          "date": "2023-12-18",
+          "sales_forecast": 349943936.0
+        },
+        {
+          "date": "2023-12-25",
+          "sales_forecast": 348361440.0
+        },
+        {
+          "date": "2024-01-01",
+          "sales_forecast": 288207008.0
+        },
+        {
+          "date": "2024-01-08",
+          "sales_forecast": 293425632.0
+        },
+        {
+          "date": "2024-01-15",
+          "sales_forecast": 295368160.0
+        },
+        {
+          "date": "2024-01-22",
+          "sales_forecast": 286233120.0
+        },
+        {
+          "date": "2024-01-29",
+          "sales_forecast": 281893504.0
+        }
+      ]
+    },
+    "Nebraska": {
+      "best_model": "xgboost",
+      "artifact_path": "C:\\Users\\jakku\\Documents\\Codex\\2026-05-06\\assignment-data-science-end-to-end\\models\\nebraska__xgboost.joblib",
+      "last_train_date": "2023-12-04",
+      "forecast": [
+        {
+          "date": "2023-12-11",
+          "sales_forecast": 100488016.0
+        },
+        {
+          "date": "2023-12-18",
+          "sales_forecast": 113393672.0
+        },
+        {
+          "date": "2023-12-25",
+          "sales_forecast": 113393672.0
+        },
+        {
+          "date": "2024-01-01",
+          "sales_forecast": 99700472.0
+        },
+        {
+          "date": "2024-01-08",
+          "sales_forecast": 96205984.0
+        },
+        {
+          "date": "2024-01-15",
+          "sales_forecast": 98544888.0
+        },
+        {
+          "date": "2024-01-22",
+          "sales_forecast": 98224344.0
+        },
+        {
+          "date": "2024-01-29",
+          "sales_forecast": 97374736.0
+        }
+      ]
+    },
+    "Nevada": {
+      "best_model": "xgboost",
+      "artifact_path": "C:\\Users\\jakku\\Documents\\Codex\\2026-05-06\\assignment-data-science-end-to-end\\models\\nevada__xgboost.joblib",
+      "last_train_date": "2023-12-04",
+      "forecast": [
+        {
+          "date": "2023-12-11",
+          "sales_forecast": 186429008.0
+        },
+        {
+          "date": "2023-12-18",
+          "sales_forecast": 183961792.0
+        },
+        {
+          "date": "2023-12-25",
+          "sales_forecast": 184772096.0
+        },
+        {
+          "date": "2024-01-01",
+          "sales_forecast": 160554496.0
+        },
+        {
+          "date": "2024-01-08",
+          "sales_forecast": 154003296.0
+        },
+        {
+          "date": "2024-01-15",
+          "sales_forecast": 152818944.0
+        },
+        {
+          "date": "2024-01-22",
+          "sales_forecast": 150887936.0
+        },
+        {
+          "date": "2024-01-29",
+          "sales_forecast": 145665184.0
+        }
+      ]
+    },
+    "New Hampshire": {
+      "best_model": "xgboost",
+      "artifact_path": "C:\\Users\\jakku\\Documents\\Codex\\2026-05-06\\assignment-data-science-end-to-end\\models\\new_hampshire__xgboost.joblib",
+      "last_train_date": "2023-12-04",
+      "forecast": [
+        {
+          "date": "2023-12-11",
+          "sales_forecast": 97663344.0
+        },
+        {
+          "date": "2023-12-18",
+          "sales_forecast": 96019904.0
+        },
+        {
+          "date": "2023-12-25",
+          "sales_forecast": 95426112.0
+        },
+        {
+          "date": "2024-01-01",
+          "sales_forecast": 81686056.0
+        },
+        {
+          "date": "2024-01-08",
+          "sales_forecast": 77932928.0
+        },
+        {
+          "date": "2024-01-15",
+          "sales_forecast": 80354944.0
+        },
+        {
+          "date": "2024-01-22",
+          "sales_forecast": 78597904.0
+        },
+        {
+          "date": "2024-01-29",
+          "sales_forecast": 76602680.0
+        }
+      ]
+    },
+    "New Mexico": {
+      "best_model": "xgboost",
+      "artifact_path": "C:\\Users\\jakku\\Documents\\Codex\\2026-05-06\\assignment-data-science-end-to-end\\models\\new_mexico__xgboost.joblib",
+      "last_train_date": "2023-12-04",
+      "forecast": [
+        {
+          "date": "2023-12-11",
+          "sales_forecast": 125641640.0
+        },
+        {
+          "date": "2023-12-18",
+          "sales_forecast": 131124792.0
+        },
+        {
+          "date": "2023-12-25",
+          "sales_forecast": 136608576.0
+        },
+        {
+          "date": "2024-01-01",
+          "sales_forecast": 116410552.0
+        },
+        {
+          "date": "2024-01-08",
+          "sales_forecast": 108743984.0
+        },
+        {
+          "date": "2024-01-15",
+          "sales_forecast": 112672808.0
+        },
+        {
+          "date": "2024-01-22",
+          "sales_forecast": 112751936.0
+        },
+        {
+          "date": "2024-01-29",
+          "sales_forecast": 108250584.0
+        }
+      ]
+    },
+    "New York": {
+      "best_model": "xgboost",
+      "artifact_path": "C:\\Users\\jakku\\Documents\\Codex\\2026-05-06\\assignment-data-science-end-to-end\\models\\new_york__xgboost.joblib",
+      "last_train_date": "2023-12-04",
+      "forecast": [
+        {
+          "date": "2023-12-11",
+          "sales_forecast": 780300992.0
+        },
+        {
+          "date": "2023-12-18",
+          "sales_forecast": 771020352.0
+        },
+        {
+          "date": "2023-12-25",
+          "sales_forecast": 771020352.0
+        },
+        {
+          "date": "2024-01-01",
+          "sales_forecast": 660271744.0
+        },
+        {
+          "date": "2024-01-08",
+          "sales_forecast": 660271744.0
+        },
+        {
+          "date": "2024-01-15",
+          "sales_forecast": 668273024.0
+        },
+        {
+          "date": "2024-01-22",
+          "sales_forecast": 630206656.0
+        },
+        {
+          "date": "2024-01-29",
+          "sales_forecast": 573877056.0
+        }
+      ]
+    },
+    "North Carolina": {
+      "best_model": "xgboost",
+      "artifact_path": "C:\\Users\\jakku\\Documents\\Codex\\2026-05-06\\assignment-data-science-end-to-end\\models\\north_carolina__xgboost.joblib",
+      "last_train_date": "2023-12-04",
+      "forecast": [
+        {
+          "date": "2023-12-11",
+          "sales_forecast": 633665856.0
+        },
+        {
+          "date": "2023-12-18",
+          "sales_forecast": 632625344.0
+        },
+        {
+          "date": "2023-12-25",
+          "sales_forecast": 633367360.0
+        },
+        {
+          "date": "2024-01-01",
+          "sales_forecast": 545967616.0
+        },
+        {
+          "date": "2024-01-08",
+          "sales_forecast": 537175680.0
+        },
+        {
+          "date": "2024-01-15",
+          "sales_forecast": 547009536.0
+        },
+        {
+          "date": "2024-01-22",
+          "sales_forecast": 543272832.0
+        },
+        {
+          "date": "2024-01-29",
+          "sales_forecast": 534718464.0
+        }
+      ]
+    },
+    "Ohio": {
+      "best_model": "xgboost",
+      "artifact_path": "C:\\Users\\jakku\\Documents\\Codex\\2026-05-06\\assignment-data-science-end-to-end\\models\\ohio__xgboost.joblib",
+      "last_train_date": "2023-12-04",
+      "forecast": [
+        {
+          "date": "2023-12-11",
+          "sales_forecast": 657736832.0
+        },
+        {
+          "date": "2023-12-18",
+          "sales_forecast": 666547584.0
+        },
+        {
+          "date": "2023-12-25",
+          "sales_forecast": 662172416.0
+        },
+        {
+          "date": "2024-01-01",
+          "sales_forecast": 567170816.0
+        },
+        {
+          "date": "2024-01-08",
+          "sales_forecast": 545802240.0
+        },
+        {
+          "date": "2024-01-15",
+          "sales_forecast": 542518528.0
+        },
+        {
+          "date": "2024-01-22",
+          "sales_forecast": 528920032.0
+        },
+        {
+          "date": "2024-01-29",
+          "sales_forecast": 506872416.0
+        }
+      ]
+    },
+    "Oklahoma": {
+      "best_model": "xgboost",
+      "artifact_path": "C:\\Users\\jakku\\Documents\\Codex\\2026-05-06\\assignment-data-science-end-to-end\\models\\oklahoma__xgboost.joblib",
+      "last_train_date": "2023-12-04",
+      "forecast": [
+        {
+          "date": "2023-12-11",
+          "sales_forecast": 300199328.0
+        },
+        {
+          "date": "2023-12-18",
+          "sales_forecast": 272310720.0
+        },
+        {
+          "date": "2023-12-25",
+          "sales_forecast": 273670496.0
+        },
+        {
+          "date": "2024-01-01",
+          "sales_forecast": 233793504.0
+        },
+        {
+          "date": "2024-01-08",
+          "sales_forecast": 241889408.0
+        },
+        {
+          "date": "2024-01-15",
+          "sales_forecast": 227746080.0
+        },
+        {
+          "date": "2024-01-22",
+          "sales_forecast": 231418592.0
+        },
+        {
+          "date": "2024-01-29",
+          "sales_forecast": 219573328.0
+        }
+      ]
+    },
+    "Oregon": {
+      "best_model": "sarima",
+      "artifact_path": "C:\\Users\\jakku\\Documents\\Codex\\2026-05-06\\assignment-data-science-end-to-end\\models\\oregon__sarima.joblib",
+      "last_train_date": "2023-12-04",
+      "forecast": [
+        {
+          "date": "2023-12-11",
+          "sales_forecast": 256855422.63714814
+        },
+        {
+          "date": "2023-12-18",
+          "sales_forecast": 194276402.30705643
+        },
+        {
+          "date": "2023-12-25",
+          "sales_forecast": 189674420.35343805
+        },
+        {
+          "date": "2024-01-01",
+          "sales_forecast": 192839317.4647182
+        },
+        {
+          "date": "2024-01-08",
+          "sales_forecast": 197642834.81252855
+        },
+        {
+          "date": "2024-01-15",
+          "sales_forecast": 187742887.35688305
+        },
+        {
+          "date": "2024-01-22",
+          "sales_forecast": 186648777.45253688
+        },
+        {
+          "date": "2024-01-29",
+          "sales_forecast": 185959958.81447127
+        }
+      ]
+    },
+    "Pennsylvania": {
+      "best_model": "xgboost",
+      "artifact_path": "C:\\Users\\jakku\\Documents\\Codex\\2026-05-06\\assignment-data-science-end-to-end\\models\\pennsylvania__xgboost.joblib",
+      "last_train_date": "2023-12-04",
+      "forecast": [
+        {
+          "date": "2023-12-11",
+          "sales_forecast": 628508608.0
+        },
+        {
+          "date": "2023-12-18",
+          "sales_forecast": 640344896.0
+        },
+        {
+          "date": "2023-12-25",
+          "sales_forecast": 639995776.0
+        },
+        {
+          "date": "2024-01-01",
+          "sales_forecast": 542204672.0
+        },
+        {
+          "date": "2024-01-08",
+          "sales_forecast": 521210432.0
+        },
+        {
+          "date": "2024-01-15",
+          "sales_forecast": 513480480.0
+        },
+        {
+          "date": "2024-01-22",
+          "sales_forecast": 497942656.0
+        },
+        {
+          "date": "2024-01-29",
+          "sales_forecast": 479232896.0
+        }
+      ]
+    },
+    "Rhode Island": {
+      "best_model": "sarima",
+      "artifact_path": "C:\\Users\\jakku\\Documents\\Codex\\2026-05-06\\assignment-data-science-end-to-end\\models\\rhode_island__sarima.joblib",
+      "last_train_date": "2023-12-04",
+      "forecast": [
+        {
+          "date": "2023-12-11",
+          "sales_forecast": 58113037.37544018
+        },
+        {
+          "date": "2023-12-18",
+          "sales_forecast": 44020392.617520206
+        },
+        {
+          "date": "2023-12-25",
+          "sales_forecast": 44480642.54729213
+        },
+        {
+          "date": "2024-01-01",
+          "sales_forecast": 44029208.201616816
+        },
+        {
+          "date": "2024-01-08",
+          "sales_forecast": 44378905.340037346
+        },
+        {
+          "date": "2024-01-15",
+          "sales_forecast": 42664082.84872451
+        },
+        {
+          "date": "2024-01-22",
+          "sales_forecast": 42385785.885516934
+        },
+        {
+          "date": "2024-01-29",
+          "sales_forecast": 43107560.246493846
+        }
+      ]
+    },
+    "South Carolina": {
+      "best_model": "xgboost",
+      "artifact_path": "C:\\Users\\jakku\\Documents\\Codex\\2026-05-06\\assignment-data-science-end-to-end\\models\\south_carolina__xgboost.joblib",
+      "last_train_date": "2023-12-04",
+      "forecast": [
+        {
+          "date": "2023-12-11",
+          "sales_forecast": 387894496.0
+        },
+        {
+          "date": "2023-12-18",
+          "sales_forecast": 360406848.0
+        },
+        {
+          "date": "2023-12-25",
+          "sales_forecast": 365281792.0
+        },
+        {
+          "date": "2024-01-01",
+          "sales_forecast": 323197632.0
+        },
+        {
+          "date": "2024-01-08",
+          "sales_forecast": 308156896.0
+        },
+        {
+          "date": "2024-01-15",
+          "sales_forecast": 308336768.0
+        },
+        {
+          "date": "2024-01-22",
+          "sales_forecast": 298122080.0
+        },
+        {
+          "date": "2024-01-29",
+          "sales_forecast": 289221344.0
+        }
+      ]
+    },
+    "South Dakota": {
+      "best_model": "sarima",
+      "artifact_path": "C:\\Users\\jakku\\Documents\\Codex\\2026-05-06\\assignment-data-science-end-to-end\\models\\south_dakota__sarima.joblib",
+      "last_train_date": "2023-12-04",
+      "forecast": [
+        {
+          "date": "2023-12-11",
+          "sales_forecast": 64091115.747367665
+        },
+        {
+          "date": "2023-12-18",
+          "sales_forecast": 48565699.51491678
+        },
+        {
+          "date": "2023-12-25",
+          "sales_forecast": 47485844.573783375
+        },
+        {
+          "date": "2024-01-01",
+          "sales_forecast": 48027016.00343129
+        },
+        {
+          "date": "2024-01-08",
+          "sales_forecast": 49116024.772116736
+        },
+        {
+          "date": "2024-01-15",
+          "sales_forecast": 47118430.58432643
+        },
+        {
+          "date": "2024-01-22",
+          "sales_forecast": 46045979.14718044
+        },
+        {
+          "date": "2024-01-29",
+          "sales_forecast": 46605066.64205323
+        }
+      ]
+    },
+    "Tennessee": {
+      "best_model": "xgboost",
+      "artifact_path": "C:\\Users\\jakku\\Documents\\Codex\\2026-05-06\\assignment-data-science-end-to-end\\models\\tennessee__xgboost.joblib",
+      "last_train_date": "2023-12-04",
+      "forecast": [
+        {
+          "date": "2023-12-11",
+          "sales_forecast": 505869280.0
+        },
+        {
+          "date": "2023-12-18",
+          "sales_forecast": 495050304.0
+        },
+        {
+          "date": "2023-12-25",
+          "sales_forecast": 490829152.0
+        },
+        {
+          "date": "2024-01-01",
+          "sales_forecast": 431353216.0
+        },
+        {
+          "date": "2024-01-08",
+          "sales_forecast": 400106336.0
+        },
+        {
+          "date": "2024-01-15",
+          "sales_forecast": 417228544.0
+        },
+        {
+          "date": "2024-01-22",
+          "sales_forecast": 405028160.0
+        },
+        {
+          "date": "2024-01-29",
+          "sales_forecast": 388968480.0
+        }
+      ]
+    },
+    "Texas": {
+      "best_model": "xgboost",
+      "artifact_path": "C:\\Users\\jakku\\Documents\\Codex\\2026-05-06\\assignment-data-science-end-to-end\\models\\texas__xgboost.joblib",
+      "last_train_date": "2023-12-04",
+      "forecast": [
+        {
+          "date": "2023-12-11",
+          "sales_forecast": 1768488960.0
+        },
+        {
+          "date": "2023-12-18",
+          "sales_forecast": 1834239616.0
+        },
+        {
+          "date": "2023-12-25",
+          "sales_forecast": 1685719040.0
+        },
+        {
+          "date": "2024-01-01",
+          "sales_forecast": 1502491904.0
+        },
+        {
+          "date": "2024-01-08",
+          "sales_forecast": 1477408896.0
+        },
+        {
+          "date": "2024-01-15",
+          "sales_forecast": 1491209088.0
+        },
+        {
+          "date": "2024-01-22",
+          "sales_forecast": 1495493120.0
+        },
+        {
+          "date": "2024-01-29",
+          "sales_forecast": 1436341888.0
+        }
+      ]
+    },
+    "Utah": {
+      "best_model": "sarima",
+      "artifact_path": "C:\\Users\\jakku\\Documents\\Codex\\2026-05-06\\assignment-data-science-end-to-end\\models\\utah__sarima.joblib",
+      "last_train_date": "2023-12-04",
+      "forecast": [
+        {
+          "date": "2023-12-11",
+          "sales_forecast": 188255353.8816147
+        },
+        {
+          "date": "2023-12-18",
+          "sales_forecast": 146177397.35632193
+        },
+        {
+          "date": "2023-12-25",
+          "sales_forecast": 145544650.45486575
+        },
+        {
+          "date": "2024-01-01",
+          "sales_forecast": 144138601.30998522
+        },
+        {
+          "date": "2024-01-08",
+          "sales_forecast": 145896209.93222177
+        },
+        {
+          "date": "2024-01-15",
+          "sales_forecast": 139270252.77945334
+        },
+        {
+          "date": "2024-01-22",
+          "sales_forecast": 137622849.98350292
+        },
+        {
+          "date": "2024-01-29",
+          "sales_forecast": 139876445.65412122
+        }
+      ]
+    },
+    "Vermont": {
+      "best_model": "xgboost",
+      "artifact_path": "C:\\Users\\jakku\\Documents\\Codex\\2026-05-06\\assignment-data-science-end-to-end\\models\\vermont__xgboost.joblib",
+      "last_train_date": "2023-12-04",
+      "forecast": [
+        {
+          "date": "2023-12-11",
+          "sales_forecast": 32058950.0
+        },
+        {
+          "date": "2023-12-18",
+          "sales_forecast": 32844394.0
+        },
+        {
+          "date": "2023-12-25",
+          "sales_forecast": 32996782.0
+        },
+        {
+          "date": "2024-01-01",
+          "sales_forecast": 29184370.0
+        },
+        {
+          "date": "2024-01-08",
+          "sales_forecast": 28072928.0
+        },
+        {
+          "date": "2024-01-15",
+          "sales_forecast": 28274630.0
+        },
+        {
+          "date": "2024-01-22",
+          "sales_forecast": 26639754.0
+        },
+        {
+          "date": "2024-01-29",
+          "sales_forecast": 25253334.0
+        }
+      ]
+    },
+    "Virginia": {
+      "best_model": "sarima",
+      "artifact_path": "C:\\Users\\jakku\\Documents\\Codex\\2026-05-06\\assignment-data-science-end-to-end\\models\\virginia__sarima.joblib",
+      "last_train_date": "2023-12-04",
+      "forecast": [
+        {
+          "date": "2023-12-11",
+          "sales_forecast": 640049584.8774779
+        },
+        {
+          "date": "2023-12-18",
+          "sales_forecast": 495668970.0422026
+        },
+        {
+          "date": "2023-12-25",
+          "sales_forecast": 487287811.9817373
+        },
+        {
+          "date": "2024-01-01",
+          "sales_forecast": 498635120.586992
+        },
+        {
+          "date": "2024-01-08",
+          "sales_forecast": 514122722.9970025
+        },
+        {
+          "date": "2024-01-15",
+          "sales_forecast": 483085988.17101973
+        },
+        {
+          "date": "2024-01-22",
+          "sales_forecast": 472377732.315959
+        },
+        {
+          "date": "2024-01-29",
+          "sales_forecast": 477383895.7664478
+        }
+      ]
+    },
+    "Washington": {
+      "best_model": "sarima",
+      "artifact_path": "C:\\Users\\jakku\\Documents\\Codex\\2026-05-06\\assignment-data-science-end-to-end\\models\\washington__sarima.joblib",
+      "last_train_date": "2023-12-04",
+      "forecast": [
+        {
+          "date": "2023-12-11",
+          "sales_forecast": 421121374.9904742
+        },
+        {
+          "date": "2023-12-18",
+          "sales_forecast": 321365669.6375194
+        },
+        {
+          "date": "2023-12-25",
+          "sales_forecast": 311750941.8844173
+        },
+        {
+          "date": "2024-01-01",
+          "sales_forecast": 316305299.6025732
+        },
+        {
+          "date": "2024-01-08",
+          "sales_forecast": 324328485.6462622
+        },
+        {
+          "date": "2024-01-15",
+          "sales_forecast": 310532237.43016046
+        },
+        {
+          "date": "2024-01-22",
+          "sales_forecast": 307479284.37676644
+        },
+        {
+          "date": "2024-01-29",
+          "sales_forecast": 307426253.81330246
+        }
+      ]
+    },
+    "West Virginia": {
+      "best_model": "sarima",
+      "artifact_path": "C:\\Users\\jakku\\Documents\\Codex\\2026-05-06\\assignment-data-science-end-to-end\\models\\west_virginia__sarima.joblib",
+      "last_train_date": "2023-12-04",
+      "forecast": [
+        {
+          "date": "2023-12-11",
+          "sales_forecast": 167210586.41344154
+        },
+        {
+          "date": "2023-12-18",
+          "sales_forecast": 126423000.75448586
+        },
+        {
+          "date": "2023-12-25",
+          "sales_forecast": 124459163.47124219
+        },
+        {
+          "date": "2024-01-01",
+          "sales_forecast": 127323313.22331843
+        },
+        {
+          "date": "2024-01-08",
+          "sales_forecast": 131702387.0092522
+        },
+        {
+          "date": "2024-01-15",
+          "sales_forecast": 126713971.1038308
+        },
+        {
+          "date": "2024-01-22",
+          "sales_forecast": 120072049.74421547
+        },
+        {
+          "date": "2024-01-29",
+          "sales_forecast": 121500058.79278421
+        }
+      ]
+    },
+    "Wisconsin": {
+      "best_model": "sarima",
+      "artifact_path": "C:\\Users\\jakku\\Documents\\Codex\\2026-05-06\\assignment-data-science-end-to-end\\models\\wisconsin__sarima.joblib",
+      "last_train_date": "2023-12-04",
+      "forecast": [
+        {
+          "date": "2023-12-11",
+          "sales_forecast": 349160255.87126535
+        },
+        {
+          "date": "2023-12-18",
+          "sales_forecast": 268359471.2754072
+        },
+        {
+          "date": "2023-12-25",
+          "sales_forecast": 266259966.8981153
+        },
+        {
+          "date": "2024-01-01",
+          "sales_forecast": 265776426.95039192
+        },
+        {
+          "date": "2024-01-08",
+          "sales_forecast": 268748999.3668912
+        },
+        {
+          "date": "2024-01-15",
+          "sales_forecast": 257029538.4031052
+        },
+        {
+          "date": "2024-01-22",
+          "sales_forecast": 256785286.7606052
+        },
+        {
+          "date": "2024-01-29",
+          "sales_forecast": 258167302.62922895
+        }
+      ]
+    },
+    "Wyoming": {
+      "best_model": "xgboost",
+      "artifact_path": "C:\\Users\\jakku\\Documents\\Codex\\2026-05-06\\assignment-data-science-end-to-end\\models\\wyoming__xgboost.joblib",
+      "last_train_date": "2023-12-04",
+      "forecast": [
+        {
+          "date": "2023-12-11",
+          "sales_forecast": 48653628.0
+        },
+        {
+          "date": "2023-12-18",
+          "sales_forecast": 44365428.0
+        },
+        {
+          "date": "2023-12-25",
+          "sales_forecast": 46458996.0
+        },
+        {
+          "date": "2024-01-01",
+          "sales_forecast": 36130684.0
+        },
+        {
+          "date": "2024-01-08",
+          "sales_forecast": 36165760.0
+        },
+        {
+          "date": "2024-01-15",
+          "sales_forecast": 36101224.0
+        },
+        {
+          "date": "2024-01-22",
+          "sales_forecast": 31816188.0
+        },
+        {
+          "date": "2024-01-29",
+          "sales_forecast": 29858422.0
+        }
+      ]
+    }
+  }
+}
